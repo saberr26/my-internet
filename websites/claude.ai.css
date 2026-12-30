@@ -23,7 +23,7 @@ aside,
 
 /* new update */
 [data-app-frame]:not([data-guest]) > [data-stage] > [data-column] > main > [data-autoscroll-container] {
-  background-color: ;
+  background-color:;
   background: none !important;
 }
 
