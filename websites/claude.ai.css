@@ -21,6 +21,30 @@ aside,
   background: none !important;
 }
 
+/* new update */
+[data-app-frame]:not([data-guest]) > [data-stage] > [data-column] > main > [data-autoscroll-container] {
+  background-color: ;
+  background: none !important;
+}
+
+/* top */
+header[data-testid="chat-header"]::before {
+  content: none !important;
+}
+
+/* bottom gradient */
+[data-testid="chat-column"] [class*="--composer-banners-h"] {
+  background-image: none !important;
+}
+
+/* input container: frosted */
+[data-testid="chat-column"] form::before {
+  background: rgb(25 25 25 / 0) !important;
+  backdrop-filter: blur(20x) !important;
+}
+
+/* end */
+
 [data-cds="ChatComposerChin"] {
   box-shadow: none !important;
 }
